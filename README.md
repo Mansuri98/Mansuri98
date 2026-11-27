@@ -53,11 +53,6 @@ I'm a passionate software developer with a love for creating innovative solution
 ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-## 📈 GitHub Stats
-
-![Mansuri98's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mansuri98&show_icons=true&theme=radical)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mansuri98&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 
 ## 📈 GitHub Streak
 
