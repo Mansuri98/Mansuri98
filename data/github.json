@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T16:05:25.458Z",
+  "fetchedAt": "2026-12-15T16:08:21.730Z",
   "login": "Mansuri98",
   "avatarUrl": "https://avatars.githubusercontent.com/u/117668345?s=400&u=0c0ce3012c25cf81be464aa80aea296b39af4340&v=4",
   "followers": 3,
@@ -1982,6 +1982,11 @@
       "bytes": 67508
     },
     {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "bytes": 54374
+    },
+    {
       "name": "Python",
       "color": "#3572A5",
       "bytes": 41972
@@ -2015,11 +2020,6 @@
       "name": "Makefile",
       "color": "#427819",
       "bytes": 6466
-    },
-    {
-      "name": "JavaScript",
-      "color": "#f1e05a",
-      "bytes": 2554
     }
   ],
   "pinned": [],
@@ -2030,8 +2030,8 @@
       "url": "https://github.com/Mansuri98/Mansuri98",
       "stars": 0,
       "forks": 0,
-      "language": "",
-      "languageColor": ""
+      "language": "JavaScript",
+      "languageColor": "#f1e05a"
     },
     {
       "name": "starwarss-book",
