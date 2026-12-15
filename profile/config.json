@@ -1,0 +1,162 @@
+{
+  "login": "Mansuri98",
+  "name": "Mansuri",
+  "tagline": "Software developer building XR worlds, iOS apps and AI tools.",
+  "location": "",
+  "palette": "red",
+  "cycleSeconds": 12,
+  "portrait": {
+    "source": "headset"
+  },
+  "about": [
+    {
+      "message": "learning Swift and building native iOS apps",
+      "when": "now"
+    },
+    {
+      "message": "wrote a crypto trading bot for Binance",
+      "when": "2026"
+    },
+    {
+      "message": "simulated turbulence on HPC clusters",
+      "when": "2024"
+    },
+    {
+      "message": "built a Star Wars character book with React and GraphQL",
+      "when": "2024"
+    },
+    {
+      "message": "building VR for education and AR for navigation in Unity",
+      "when": "2023"
+    },
+    {
+      "message": "init: software developer, hooked on extended reality",
+      "when": "2022"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Unity",
+      "icon": "unity"
+    },
+    {
+      "name": "C#",
+      "glyph": "C#",
+      "color": "#9b4f96"
+    },
+    {
+      "name": "C++",
+      "icon": "cplusplus"
+    },
+    {
+      "name": "Swift",
+      "icon": "swift"
+    },
+    {
+      "name": "Kotlin",
+      "icon": "kotlin"
+    },
+    {
+      "name": "Dart",
+      "icon": "dart"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": ".NET",
+      "icon": "dotnet"
+    },
+    {
+      "name": "Firebase",
+      "icon": "firebase"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "mongodb"
+    },
+    {
+      "name": "MySQL",
+      "icon": "mysql"
+    },
+    {
+      "name": "TensorFlow",
+      "icon": "tensorflow"
+    },
+    {
+      "name": "Blender",
+      "icon": "blender"
+    },
+    {
+      "name": "Figma",
+      "icon": "figma"
+    }
+  ],
+  "projectsFrom": "pinned",
+  "projects": [
+    {
+      "name": "starwarss-book",
+      "description": "Star Wars character reference book with filters, favourites and paging. React, TypeScript and Apollo GraphQL.",
+      "tags": [
+        "react",
+        "graphql",
+        "typescript"
+      ]
+    },
+    {
+      "name": "binance-trading-bot",
+      "tags": [
+        "python",
+        "trading",
+        "backtesting"
+      ]
+    },
+    {
+      "name": "GamePhysicsMassSpringSimulator",
+      "description": "Mass spring physics simulator, a group project for the Game Physics course at TU Munich.",
+      "tags": [
+        "c++",
+        "physics",
+        "simulation"
+      ]
+    },
+    {
+      "name": "mymawqif-legal",
+      "tags": [
+        "html",
+        "privacy",
+        "support"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@Mansuri98",
+      "url": "https://github.com/Mansuri98",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "Mohamed Mansuri",
+      "url": "https://www.linkedin.com/in/mohamed-mansuri-unity-developer/",
+      "icon": "linkedin",
+      "color": "#0a66c2"
+    },
+    {
+      "label": "Email",
+      "handle": "mohamed.mansuri@tum.de",
+      "url": "mailto:mohamed.mansuri@tum.de",
+      "icon": "mail"
+    }
+  ]
+}
