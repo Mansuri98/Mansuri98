@@ -79,7 +79,7 @@ export function animCss(T) {
 @keyframes flip{0%{opacity:0;transform:scaleX(0)}2.6%{opacity:1;transform:scaleX(1)}76%{opacity:1;transform:scaleX(1)}78.6%{opacity:0;transform:scaleX(0)}100%{opacity:0;transform:scaleX(0)}}
 @keyframes type{0%{transform:scaleX(1)}7%{transform:scaleX(0)}76%{transform:scaleX(0)}79%{transform:scaleX(1)}100%{transform:scaleX(1)}}
 @keyframes glint{0%{opacity:0}.1%{opacity:1}.9%{opacity:1}1%{opacity:0}100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.a,.dr,.fl{animation:none}.c,.g,.sw{display:none}}`;
+@media (prefers-reduced-motion:reduce){.dr,.fl{animation-name:pop}.g,.sw{display:none}}`;
 }
 
 export const delayStyle = (d) => `animation-delay:${r2(d)}s`;
