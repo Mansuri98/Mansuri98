@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="42" viewBox="0 0 840 42" role="img" aria-label="Projects"><title>Projects</title><style>text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}.tx{fill:#1f2328}.mu{fill:#59636e}.fa{fill:#818b98}.ac{fill:#cf2236}
+.a{animation:pop 12s linear infinite both}
+.c{transform-box:fill-box;transform-origin:100% 50%;animation:type 12s infinite both}
+.g{opacity:0;animation:glint 12s linear infinite both}
+.sc{opacity:0;animation:scan 12s infinite both}
+@keyframes pop{0%{opacity:0}1.4%{opacity:1}76%{opacity:1}77.6%{opacity:0}100%{opacity:0}}
+@keyframes type{0%{transform:scaleX(1)}7%{transform:scaleX(0)}76%{transform:scaleX(0)}79%{transform:scaleX(1)}100%{transform:scaleX(1)}}
+@keyframes glint{0%{opacity:0}.1%{opacity:1}.9%{opacity:1}1%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.a{animation:none}.c,.g,.sc{display:none}}</style><rect x="24" y="18" width="10" height="10" fill="#cf2236"/><text x="42" y="28" font-size="14" font-weight="700" class="tx">projects</text><text x="122.12" y="28" font-size="12" class="mu">gh repo list --pinned</text><text x="816" y="28" font-size="12" text-anchor="end" class="mu">3 of 0 public repos</text></svg>

@@ -1,0 +1,16 @@
+{
+  "name": "mansuri98-profile",
+  "private": true,
+  "type": "module",
+  "description": "Builds the animated square cards for the GitHub profile README.",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "simple-icons": "^16.41.0"
+  }
+}
