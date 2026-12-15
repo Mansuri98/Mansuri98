@@ -27,9 +27,13 @@ const PALETTES = {
     accent: { dark: '#39d353', light: '#1a7f37' },
   },
   blue: {
-    dark: ['#161b22', '#0c2d6b', '#1158c7', '#388bfd', '#79c0ff'],
-    light: ['#eff1f3', '#b6d7ff', '#6cb0ff', '#2f81f7', '#0a4fb8'],
-    accent: { dark: '#58a6ff', light: '#0969da' },
+    dark: ['#0F1A2E', '#0B2E6B', '#1356C8', '#2F80FF', '#7DB6FF'],
+    light: ['#E0E9F6', '#BCD3F6', '#7DA9F0', '#1F63E6', '#0B3A9A'],
+    accent: { dark: '#6AABFF', light: '#1A5BD8' },
+    cards: {
+      dark: { bg: '#0A101C', border: '#1B2740', text: '#EEF3FB', muted: '#8F9DB5', faint: '#66758F' },
+      light: { bg: '#F4F8FD', border: '#D3DFEF', text: '#0A1428', muted: '#55647F', faint: '#748299' },
+    },
   },
 };
 

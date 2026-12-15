@@ -3,7 +3,7 @@
   "name": "Mansuri",
   "tagline": "Software developer building XR worlds, iOS apps and AI tools.",
   "location": "",
-  "palette": "red",
+  "palette": "blue",
   "cycleSeconds": 12,
   "portrait": {
     "source": "headset"
