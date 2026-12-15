@@ -1,6 +1,6 @@
 // Builds every card in assets/ (dark and light), assets/avatar.png and README.md
 // from profile.config.json and live GitHub numbers. Run: npm run build
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { Resvg } from '@resvg/resvg-js';
@@ -57,6 +57,11 @@ for (const mode of ['dark', 'light']) {
   projects.forEach((repo, i) => put(`project-${i + 1}-${mode}.svg`, cards.projectTile({ ...ctx, repo, index: i })));
   (cfg.links || []).forEach((link, i) => put(`link-${i + 1}-${mode}.svg`, cards.linkButton({ ...ctx, link, icon: linkIcons[i], index: i })));
   put(`footer-${mode}.svg`, cards.footer(ctx));
+}
+
+// drop cards from earlier builds that this build did not make (fewer projects or links)
+for (const f of readdirSync(assets)) {
+  if (f.endsWith('.svg') && !files.includes(f)) rmSync(join(assets, f));
 }
 
 // a still of the portrait, centred, to use as the GitHub profile picture
