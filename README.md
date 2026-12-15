@@ -6,17 +6,17 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg"><img alt="Stack: Unity, C#, C++, Swift, Kotlin, Dart, TypeScript, JavaScript, React, .NET, Firebase, MongoDB, MySQL, TensorFlow, Blender, Figma" src="assets/stack-dark.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"><img alt="796 contributions, 1 commits, 0 pull requests, 0 issues, 0 stars, 6 public repos in the last 12 months" src="assets/stats-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"><img alt="796 contributions in the last 12 months, longest streak 13 days, 6 public repos" src="assets/stats-dark.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg"><img alt="796 contributions in the last year. Current streak 0 days, longest 13 days." src="assets/streak-dark.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg"><img alt="Projects" src="assets/projects-dark.svg" width="100%"></picture>
 
 <p>
-<a href="https://github.com/Mansuri98/starwarss-book"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg"><img alt="starwarss-book: Star Wars Archives" src="assets/project-1-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/Mansuri98/starwarss-book"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg"><img alt="starwarss-book: Star Wars character reference book with filters, favourites and paging. React, TypeScript and Apollo GraphQL." src="assets/project-1-dark.svg" width="49%"></picture></a>
 <a href="https://github.com/Mansuri98/binance-trading-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg"><img alt="binance-trading-bot: Python trading bot for Binance with RSI strategy and backtest harness" src="assets/project-2-dark.svg" width="49%"></picture></a>
-<a href="https://github.com/Mansuri98/GamePhysicsMassSpringSimulator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg"><img alt="GamePhysicsMassSpringSimulator: // this is a group project for Game Physics Course at TU Munich" src="assets/project-3-dark.svg" width="49%"></picture></a>
-<a href="https://github.com/Mansuri98/Mansuri98"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-4-light.svg"><img alt="Mansuri98: Mohamed Mansuri - A  Virtual Reality Unity3D Developer" src="assets/project-4-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/Mansuri98/GamePhysicsMassSpringSimulator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg"><img alt="GamePhysicsMassSpringSimulator: Mass spring physics simulator, a group project for the Game Physics course at TU Munich." src="assets/project-3-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/Mansuri98/mymawqif-legal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-4-light.svg"><img alt="mymawqif-legal: MyMawqif privacy policy and support pages" src="assets/project-4-dark.svg" width="49%"></picture></a>
 </p>
 
 <p>

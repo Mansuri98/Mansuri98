@@ -82,7 +82,7 @@ export function hero({ cfg, data, theme, T, portrait }) {
 
   const facts = [
     `${fmt(data.calendar.total)} contributions this year`,
-    `${fmt(data.streak.current)} day streak`,
+    data.streak.current > 0 ? `${fmt(data.streak.current)} day streak` : `${fmt(data.streak.longest)} day best streak`,
     `${fmt(data.publicRepos)} public repos`,
   ];
   let fx = x0;
@@ -179,9 +179,15 @@ export function stats({ data, theme, T }) {
     `<text x="538" y="38" font-size="14" font-weight="700" class="tx">languages</text>` +
     `<text x="${r2(538 + textWidth('languages', 14) * 1.04 + 10)}" y="38" font-size="12" class="mu">by bytes</text>`;
 
+  // measures that include private work, so a mostly private account still shows its activity
+  const days = data.calendar.weeks.flat();
   const metrics = [
-    ['contribs', data.calendar.total], ['commits', data.commits], ['PRs', data.pullRequests],
-    ['issues', data.issues], ['stars', data.stars], ['repos', data.publicRepos],
+    ['contribs', data.calendar.total],
+    ['active days', days.filter((d) => d.count > 0).length],
+    ['best day', Math.max(0, ...days.map((d) => d.count))],
+    ['best streak', data.streak.longest],
+    ['repos', data.publicRepos],
+    ['languages', (data.languages || []).length],
   ];
   const max = Math.max(1, ...metrics.map((m) => m[1]));
   const colW = (488 - 24) / metrics.length;

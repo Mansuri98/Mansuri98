@@ -17,7 +17,7 @@ Edit `profile.config.json` on GitHub and commit. The Action rebuilds everything 
 | `about` | The `git log` lines. The first one gets `HEAD -> main`. |
 | `stack` | Icons. `icon` is a [Simple Icons](https://simpleicons.org) slug. Without one, `glyph` is drawn in pixel letters. |
 | `projectsFrom` | `pinned` uses the repos you pin on your profile. `config` uses the `projects` list. |
-| `projects` | Fallback list, and descriptions for repos that have none on GitHub. |
+| `projects` | Used when nothing is pinned. A `description` here replaces the one on GitHub. |
 | `links` | The buttons at the bottom. |
 
 ## Numbers

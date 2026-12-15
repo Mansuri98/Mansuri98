@@ -24,8 +24,8 @@ const linkIcons = (cfg.links || []).map(stackIcon);
 // pinned repos on GitHub win; otherwise the list in the config, topped up with starred repos
 function pickProjects() {
   const notes = Object.fromEntries((cfg.projects || []).map((p) => [p.name, p]));
-  // a description in the config only fills in for a repo that has none on GitHub
-  const withNotes = (r) => ({ ...r, description: r.description || notes[r.name]?.description || '' });
+  // a description in the config replaces the one on GitHub
+  const withNotes = (r) => ({ ...r, description: notes[r.name]?.description || r.description || '' });
   if (cfg.projectsFrom !== 'config' && data.pinned?.length) return data.pinned.slice(0, 4).map(withNotes);
   const picked = [];
   for (const p of cfg.projects || []) {
@@ -37,6 +37,7 @@ function pickProjects() {
   }
   for (const r of [...data.repos].sort((a, b) => b.stars - a.stars)) {
     if (picked.length >= 4) break;
+    if (r.name.toLowerCase() === cfg.login.toLowerCase()) continue; // the profile repo itself
     if (!picked.some((p) => p.name === r.name)) picked.push(withNotes(r));
   }
   return picked.slice(0, 4);
@@ -107,7 +108,7 @@ const readme = [
   '',
   pic('stack', 'Stack: ' + (cfg.stack || []).map((x) => x.name).join(', ')),
   '',
-  pic('stats', `${fmt(data.calendar.total)} contributions, ${fmt(data.commits)} commits, ${fmt(data.pullRequests)} pull requests, ${fmt(data.issues)} issues, ${fmt(data.stars)} stars, ${fmt(data.publicRepos)} public repos in the last 12 months`),
+  pic('stats', `${fmt(data.calendar.total)} contributions in the last 12 months, longest streak ${s.longest} days, ${fmt(data.publicRepos)} public repos`),
   '',
   pic('streak', `${fmt(data.calendar.total)} contributions in the last year. Current streak ${s.current} days, longest ${s.longest} days.`),
   '',
