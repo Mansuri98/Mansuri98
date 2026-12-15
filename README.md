@@ -8,7 +8,7 @@
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="Last 12 months: 796 contributions, 78 active days, best day 113, best streak 13 days, 6 public repos" src="profile/cards/stats-dark.svg" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img alt="Languages: C++, C, HLSL, C#, Python" src="profile/cards/languages-dark.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img alt="Languages: C++, C, HLSL, C#, JavaScript" src="profile/cards/languages-dark.svg" width="49%"></picture>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img alt="796 contributions in the last year. Current streak 0 days, longest 13 days." src="profile/cards/streak-dark.svg" width="100%"></picture>
