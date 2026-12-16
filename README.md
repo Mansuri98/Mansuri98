@@ -28,4 +28,4 @@
 <a href="mailto:mohamed.mansuri@tum.de"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg"><img alt="Email: mohamed.mansuri@tum.de" src="profile/cards/link-3-dark.svg" width="32%"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img alt="git push origin main. Everything up to date. Updated 2026-12-15." src="profile/cards/footer-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img alt="git push origin main. Everything up to date. Updated 2026-12-16." src="profile/cards/footer-dark.svg" width="100%"></picture>
