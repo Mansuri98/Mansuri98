@@ -7,11 +7,11 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img alt="Stack: Unity, C#, C++, Swift, Kotlin, Dart, TypeScript, JavaScript, React, .NET, Firebase, MongoDB, MySQL, TensorFlow, Blender, Figma" src="profile/cards/stack-dark.svg" width="100%"></picture>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="Last 12 months: 796 contributions, 78 active days, best day 113, best streak 13 days, 6 public repos" src="profile/cards/stats-dark.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="Last 12 months: 889 contributions, 81 active days, best day 113, best streak 13 days, 6 public repos" src="profile/cards/stats-dark.svg" width="49%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img alt="Languages: C++, C, HLSL, C#, JavaScript" src="profile/cards/languages-dark.svg" width="49%"></picture>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img alt="796 contributions in the last year. Current streak 0 days, longest 13 days." src="profile/cards/streak-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img alt="889 contributions in the last year. Current streak 1 days, longest 13 days." src="profile/cards/streak-dark.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img alt="Projects" src="profile/cards/projects-dark.svg" width="100%"></picture>
 
@@ -28,4 +28,4 @@
 <a href="mailto:mohamed.mansuri@tum.de"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg"><img alt="Email: mohamed.mansuri@tum.de" src="profile/cards/link-3-dark.svg" width="32%"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img alt="git push origin main. Everything up to date. Updated 2026-12-17." src="profile/cards/footer-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img alt="git push origin main. Everything up to date. Updated 2026-12-18." src="profile/cards/footer-dark.svg" width="100%"></picture>
